@@ -38,6 +38,9 @@
 - [x] Ajudar usuário a publicar o site
 
 ## Deploy Automático
-- [ ] Criar repositório no GitHub
-- [ ] Fazer push do código
-- [ ] Criar botão de deploy de 1 clique para Vercel
+- [x] Criar repositório no GitHub
+- [x] Fazer push do código
+- [x] Criar botão de deploy de 1 clique para Vercel
+
+## Atualizações
+- [x] Atualizar pre\u00e7o do Retrato Contempor\u00e2neo para R$ 790,00

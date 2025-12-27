@@ -4,7 +4,7 @@ export const artworks = [
     title: "Retrato Contemporâneo",
     technique: "Óleo sobre tela",
     dimensions: "80x60 cm",
-    price: "R$ 1.500,00",
+    price: "R$ 790,00",
     description: "Retrato vibrante de mulher com turbante listrado e óculos laranja sobre fundo verde turquesa.",
     image: "/images/obra1.jpeg"
   },
