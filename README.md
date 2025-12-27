@@ -2,12 +2,20 @@
 
 Site profissional de portfólio para exibir quadros pintados à mão.
 
-## 🌐 Acesso
+## 🚀 Deploy com 1 Clique no Vercel
 
-**URL Atual (Desenvolvimento):**
-```
-https://5173-isowgc8r567urzfjptwds-9444b968.us2.manus.computer
-```
+Clique no botão abaixo para publicar seu site automaticamente no Vercel:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/michaelsjc-source/galeria-vale-portfolio)
+
+**Instruções:**
+1. Clique no botão acima
+2. Faça login no Vercel (se ainda não estiver logado)
+3. Clique em "Deploy"
+4. Aguarde 2-3 minutos
+5. ✅ Pronto! Seu site estará online!
+
+---
 
 ## 📋 O que está incluído
 
@@ -21,28 +29,37 @@ https://5173-isowgc8r567urzfjptwds-9444b968.us2.manus.computer
 
 ## 📂 Arquivos Importantes
 
-- `INSTRUCOES.md` - Documentação completa com instruções de publicação
+- `GUIA_RAPIDO_VERCEL.md` - Guia rápido de publicação
+- `COMO_PUBLICAR_VERCEL.md` - Documentação completa
 - `galeria_vale_qrcode.png` - QR Code para acesso ao site
 - `src/data/artworks.js` - Dados das obras (para editar preços, adicionar obras)
 - `src/components/Contact.jsx` - Informações de contato (para adicionar WhatsApp)
 
-## 🚀 Como Executar
+## 🚀 Como Executar Localmente
 
 ```bash
-cd /home/ubuntu/art_gallery_portfolio
+# Instalar dependências
 pnpm install
+# ou
+npm install
+
+# Iniciar servidor de desenvolvimento
 pnpm dev
+# ou
+npm run dev
 ```
 
 Acesse: http://localhost:5173
 
-## 📦 Como Publicar
+## 📦 Como Fazer Build
 
-Veja instruções detalhadas no arquivo `INSTRUCOES.md` para:
-- Publicar no Vercel (gratuito)
-- Publicar no Netlify (gratuito)
-- Configurar domínio personalizado
-- Gerar novo QR Code com URL final
+```bash
+pnpm build
+# ou
+npm run build
+```
+
+Os arquivos otimizados estarão na pasta `dist/`.
 
 ## 📞 Contato
 
@@ -52,4 +69,4 @@ Veja instruções detalhadas no arquivo `INSTRUCOES.md` para:
 
 ---
 
-**⚠️ Leia o arquivo `INSTRUCOES.md` para instruções completas de publicação e configuração de domínio.**
+**⚠️ Leia os arquivos de documentação para instruções completas de publicação e configuração de domínio.**
